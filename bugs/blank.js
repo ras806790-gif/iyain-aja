@@ -1,3 +1,4 @@
+// bugs/blank.js
 const { generateWAMessageFromContent } = require('@whiskeysockets/baileys');
 
 async function blankMessage(arc, target) {
